@@ -1,6 +1,19 @@
 window.PROFILE = {
   "name": "Huaxia Zhang",
-  "orcid": "https://orcid.org/0000-0001-8928-1811",
+  "chineseName": "张华霞",
+  "orcid": "",
+  "department": "https://xinxi.sdau.edu.cn/_t4358/3401/list.psp",
+  "faculty": "",
+  "school": "https://xinxi.sdau.edu.cn/",
+  "appointment": {
+    "from": "2025-04",
+    "zh": "山东农业大学",
+    "en": "Shandong Agricultural University"
+  },
+  "email": {
+    "primary": "skdzhx@163.com",
+    "university": ""
+  },
   "education": [
     {
       "from": "2020-09",
@@ -36,7 +49,75 @@ window.PROFILE = {
       "url": "https://www.sdust.edu.cn/"
     }
   ],
+  "interests": [
+    {
+      "zh": [
+        "信号检测与参数估计",
+        "围绕高机动 USV/AUV 跨域声学探测与水下目标定位导航，研究小样本 LFM 信号无网格时延估计、TDOA/FDOA 协同定位及自适应卡尔曼滤波跟踪方法。"
+      ],
+      "en": [
+        "Signal detection and parameter estimation",
+        "Research focuses on cross-domain USV/AUV acoustic localization and tracking, including gridless TDOA estimation for small-sample LFM signals, TDOA/FDOA collaborative localization, and adaptive Kalman filtering."
+      ]
+    },
+    {
+      "zh": [
+        "阵列信号处理与目标识别",
+        "针对复杂海洋与低分辨雷达场景，开展超宽带稀疏阵方位估计、弱通信下多源目标关联，以及分数阶 Fourier 域多重分形特征提取与目标分类研究。"
+      ],
+      "en": [
+        "Array signal processing and target recognition",
+        "Studies cover ultra-wideband sparse array direction-of-arrival estimation, multi-source target association under weak underwater communication, and multifractal target classification in the fractional Fourier domain."
+      ]
+    },
+    {
+      "zh": [
+        "嵌入式人工智能与智慧农业",
+        "结合多核 DSP 与低功耗 ARM 嵌入式平台，开展实时水声与物联网信号处理系统开发、机器学习及智慧农业感知与预测应用研究。"
+      ],
+      "en": [
+        "Embedded AI and smart agriculture",
+        "Develops real-time signal processing systems on multi-core DSP and low-power ARM platforms, alongside machine learning applications in smart agriculture and IoT systems."
+      ]
+    }
+  ],
+  "projects": [
+    "主持山东省自然科学基金青年项目（无人船/水下航行器跨域协同定位导航与跟踪控制，2025–2028），并作为子系统负责人或核心成员参与中船研究院所合作项目、水下低功耗声学通信定位一体机、多核 DSP 水声信号处理及超宽带稀疏阵方位估计等多项科研与工程项目。",
+    "Principal Investigator of a Shandong Provincial Natural Science Foundation Youth Project (2025–2028) on USV/AUV cross-domain localization and tracking, and subsystem lead or key contributor to multiple marine acoustic signal processing, low-power underwater localization, and sparse array projects."
+  ],
+  "featuredDois": [
+    "10.1109/JIOT.2026.3715797"
+  ],
+  "progress": {
+    "submitted": {},
+    "writing": {}
+  },
   "papers": [
+    {
+      "year": 2026,
+      "title": "Enhanced Unscented Kalman Filter With Time-Varying Attenuation Factor for Cross-Domain Unmanned Surface Vehicle/Autonomous Underwater Vehicle Tracking Using Time-Direction of Arrival Measurements",
+      "authors": [
+        "Huaxia Zhang",
+        "He He",
+        "Shaowei Rong",
+        "Fenggang Sun",
+        "Huigang Wang"
+      ],
+      "journal": "Journal of Field Robotics",
+      "volume": "1",
+      "issue": "",
+      "pages": "1-16",
+      "doi": "",
+      "url": "",
+      "publisher": "Wiley",
+      "month": 0,
+      "label": [
+        "跨域 USV/AUV 协同目标跟踪的增强无迹卡尔曼滤波",
+        "Enhanced UKF for cross-domain USV/AUV tracking"
+      ],
+      "titleZh": "基于时变衰减因子增强无迹卡尔曼滤波的跨域 USV/AUV 协同跟踪方法",
+      "corresponding": []
+    },
     {
       "year": 2026,
       "title": "Dual Similarity-Driven Federated Learning for Smart-Meter-Based Load Forecasting in IoT Power Systems",
@@ -68,330 +149,68 @@ window.PROFILE = {
     },
     {
       "year": 2026,
-      "title": "Coherent Synthesis Method for Flexible DCAR Under Low-Power and High-Precision Requirements",
+      "title": "Power Grid Line Loss Rate Prediction Based on Time-Frequency Analysis and Multi-Scale Modeling",
       "authors": [
-        "Yinan Zhao",
-        "Han Wu",
-        "Yingchun Li",
-        "Zhongqing Zhao",
-        "Wugang Meng",
-        "Zhaolin Zhang"
+        "Peng Lan",
+        "Cikui Liu",
+        "Fenggang Sun",
+        "Chao Ma",
+        "Huaxia Zhang"
       ],
-      "journal": "IEEE Internet of Things Journal",
-      "volume": "13",
-      "issue": "8",
-      "pages": "17604-17617",
-      "doi": "10.1109/JIOT.2026.3662688",
-      "url": "https://ieeexplore.ieee.org/document/11386883/",
-      "publisher": "IEEE Xplore",
-      "month": 4,
-      "label": [
-        "低功率标校条件下的分布式相参合成",
-        "Coherent synthesis for flexible DCAR with low-power calibration"
-      ],
-      "titleZh": "低功率与高精度要求下灵活部署的分布式相参孔径雷达相参合成方法",
-      "corresponding": [
-        "Yingchun Li",
-        "Zhaolin Zhang"
-      ],
-      "figure": {
-        "file": "calibration.jpg",
-        "n": 1,
-        "alt": [
-          "分布式相参孔径雷达子阵的低功率标校示意图",
-          "Low-power calibration of a DCAR subarray"
-        ]
-      }
-    },
-    {
-      "year": 2024,
-      "title": "DCAR Subarray Location Method in Complex Environment Based on ISGMD-TSELM",
-      "authors": [
-        "Zhaolin Zhang",
-        "Yinan Zhao",
-        "Ming Jin",
-        "Wugang Meng",
-        "Zhanfeng Zhao",
-        "Xiang Feng"
-      ],
-      "journal": "IEEE Transactions on Vehicular Technology",
-      "volume": "73",
-      "issue": "12",
-      "pages": "19539-19549",
-      "doi": "10.1109/TVT.2024.3442816",
-      "url": "https://ieeexplore.ieee.org/document/10634789/",
-      "publisher": "IEEE Xplore",
-      "month": 12,
-      "label": [
-        "复杂环境下的分布式雷达子阵定位",
-        "Subarray localization in complex environments"
-      ],
-      "titleZh": "复杂环境下基于 ISGMD-TSELM 的分布式相参孔径雷达子阵定位方法",
-      "corresponding": [
-        "Xiang Feng"
-      ],
-      "figure": {
-        "file": "tselm.png",
-        "n": 8,
-        "alt": [
-          "TSELM 处理后信号协方差矩阵特征值的三维分布",
-          "Three-dimensional distribution of the signal covariance matrix eigenvalues after TSELM processing"
-        ]
-      }
-    },
-    {
-      "year": 2024,
-      "title": "Multi-Domain Extended ELM-DOA Subarray Localization Method Based on Distributed Coherent Aperture Radar",
-      "authors": [
-        "Zhaolin Zhang",
-        "Wugang Meng",
-        "Mingqi Song",
-        "Zhanfeng Zhao",
-        "Fengcong Li",
-        "Xiang Feng",
-        "Yinan Zhao"
-      ],
-      "journal": "IEEE Transactions on Vehicular Technology",
-      "volume": "73",
-      "issue": "3",
-      "pages": "3469-3484",
-      "doi": "10.1109/TVT.2023.3323528",
-      "url": "https://ieeexplore.ieee.org/document/10275081/",
-      "publisher": "IEEE Xplore",
-      "month": 3,
-      "label": [
-        "基于多域扩展极限学习机的子阵定位",
-        "Subarray localization using multi-domain extended ELM"
-      ],
-      "titleZh": "分布式相参孔径雷达的多域扩展 ELM-DOA 子阵定位方法",
-      "corresponding": [
-        "Yinan Zhao"
-      ],
-      "figure": {
-        "file": "aeelm.png",
-        "n": 2,
-        "alt": [
-          "空域扩展极限学习机（AEELM）的网络结构",
-          "Network architecture of the airspace extension extreme learning machine (AEELM)"
-        ]
-      }
-    },
-    {
-      "year": 2024,
-      "title": "Application of Symplectic Geometry Mode Decomposition Based on Gaussian Process Space Angle in DOA Estimation",
-      "authors": [
-        "Zhaolin Zhang",
-        "Yinan Zhao",
-        "Wugang Meng",
-        "Yingchun Li",
-        "Ming Jin"
-      ],
-      "journal": "IEEE Transactions on Instrumentation and Measurement",
-      "volume": "73",
-      "issue": "",
-      "pages": "1-12",
-      "doi": "10.1109/TIM.2023.3344151",
-      "url": "https://ieeexplore.ieee.org/document/10365570/",
-      "publisher": "IEEE Xplore",
+      "journal": "Journal of University of Jinan (Science and Technology)",
+      "volume": "40",
+      "issue": "5",
+      "pages": "685-695",
+      "doi": "10.13349/j.cnki.jdxbn.20260710.001",
+      "url": "",
+      "publisher": "CNKI",
       "month": 0,
       "label": [
-        "基于高斯过程空间角的波达方向估计",
-        "Direction-of-arrival estimation using Gaussian process space angles"
+        "基于时频分析与多尺度建模的电网线损率预测",
+        "Power grid line loss rate prediction via time-frequency analysis"
       ],
-      "titleZh": "基于高斯过程空间角的辛几何模态分解在波达方向估计中的应用",
-      "corresponding": [
-        "Ming Jin"
-      ],
-      "figure": {
-        "file": "spectrum.png",
-        "n": 13,
-        "alt": [
-          "单目标条件下不同预处理方法对应的 MUSIC 和 Capon 空间谱",
-          "MUSIC and Capon spatial spectra for a single target with different preprocessing methods"
-        ]
-      }
+      "titleZh": "基于时频分析与多尺度建模的电网线损率预测",
+      "corresponding": []
     },
     {
-      "year": 2022,
-      "title": "Application of multi-angle millimeter-wave radar detection in human motion behavior and micro-action recognition",
+      "year": 2025,
+      "title": "Analysis of the Influence of Timing Error on the Accuracy of Cross-Domain USV/AUV Positioning and Navigation System",
       "authors": [
-        "Zhaolin Zhang",
-        "Wugang Meng",
-        "Mingqi Song",
-        "Yuhan Liu",
-        "Yinan Zhao",
-        "Xiang Feng",
-        "Fengcong Li"
+        "Huaxia Zhang",
+        "He He",
+        "Huigang Wang"
       ],
-      "journal": "Measurement Science and Technology",
-      "volume": "33",
-      "issue": "10",
-      "pages": "105107",
-      "doi": "10.1088/1361-6501/ac7779",
-      "url": "https://iopscience.iop.org/article/10.1088/1361-6501/ac7779",
-      "publisher": "IOPscience",
-      "month": 7,
+      "journal": "GNSS World of China",
+      "volume": "50",
+      "issue": "5",
+      "pages": "107-116",
+      "doi": "",
+      "url": "",
+      "publisher": "CNKI",
+      "month": 0,
       "label": [
-        "多角度毫米波雷达人体行为与微动作识别",
-        "Multi-angle millimeter-wave radar for human motion recognition"
+        "授时误差对跨域 USV/AUV 定位导航精度的影响分析",
+        "Timing error analysis for cross-domain USV/AUV positioning"
       ],
-      "titleZh": "多角度毫米波雷达探测在人体行为与微动作识别中的应用",
-      "corresponding": [
-        "Fengcong Li"
-      ]
+      "titleZh": "授时误差对跨域 USV/ARV 定位导航系统精度的影响分析",
+      "corresponding": []
     },
     {
-      "year": 2019,
-      "title": "A novel feature extraction method of eddy current testing for defect detection based on machine learning",
+      "year": 2024,
+      "title": "Accurate TDOA estimation using matching cumulative estimator for LFM signal with small samples",
       "authors": [
-        "Liyuan Yin",
-        "Bo Ye",
-        "Zhaolin Zhang",
-        "Yang Tao",
-        "Hanyang Xu",
-        "Jorge R. Salas Avila",
-        "Wuliang Yin"
+        "Huaxia Zhang",
+        "Huigang Wang",
+        "W. Zhao"
       ],
-      "journal": "NDT & E International",
-      "volume": "107",
+      "journal": "Signal Processing",
+      "volume": "221",
       "issue": "",
-      "pages": "102108",
-      "doi": "10.1016/j.ndteint.2019.04.005",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0963869518306121",
-      "publisher": "ScienceDirect",
-      "month": 10,
+      "pages": "1-11",
+      "doi": "",
+      "url": "",
+      "publisher": "Elsevier",
+      "month": 0,
       "label": [
-        "涡流缺陷检测的特征提取",
-        "Feature extraction for defect detection in eddy current testing"
-      ],
-      "titleZh": "基于机器学习的涡流检测缺陷特征提取新方法",
-      "corresponding": [
-        "Yang Tao"
-      ]
-    }
-  ],
-  "chineseName": "张朝林",
-  "department": "https://xinxi.sdau.edu.cn/_t4358/3401/list.psp",
-  "faculty": "https://xinxi.sdau.edu.cn/_s50/2025/0913/c3435a262690/page.psp",
-  "school": "https://xinxi.sdau.edu.cn/",
-  "featuredDois": [
-    "10.1109/JIOT.2026.3662688",
-    "10.1109/TVT.2024.3442816",
-    "10.1109/TIM.2023.3344151",
-    "10.1109/TVT.2023.3323528"
-  ],
-  "appointment": {
-    "from": "2025-09",
-    "zh": "山东农业大学",
-    "en": "Shandong Agricultural University"
-  },
-  "interests": [
-    {
-      "zh": [
-        "分布式相参孔径雷达信号处理",
-        "研究低功率标校条件下的子阵定位与波达方向估计，分析子阵位置误差对相参合成性能的影响。"
-      ],
-      "en": [
-        "Signal processing for distributed coherent aperture radar",
-        "Research focuses on subarray localization and direction-of-arrival estimation under low-power calibration, particularly how position errors affect coherent synthesis."
-      ]
-    },
-    {
-      "zh": [
-        "设施农业作物生长预测",
-        "以温室番茄为研究对象，利用 RGB-D 图像估计株高、叶面积、全株鲜重和红果数，探索如何通过连续观测预测作物长势。"
-      ],
-      "en": [
-        "Crop growth prediction in controlled environments",
-        "RGB-D images provide estimates of plant height, leaf area, whole-plant fresh weight and red fruit count in greenhouse tomatoes. The aim is to predict crop growth from repeated observations."
-      ]
-    },
-    {
-      "zh": [
-        "设施农业系统最优调控",
-        "结合作物生长需求、温室内温湿度和室外气象条件，在仿真中比较通风、加热和遮阳策略，研究如何在维持适宜生长环境的同时降低能耗。"
-      ],
-      "en": [
-        "Optimal control of protected agriculture systems",
-        "Simulations compare ventilation, heating and shading strategies under different weather conditions. The goal is to reduce energy use while maintaining the temperature and humidity needed for crop growth."
-      ]
-    }
-  ],
-  "email": {
-    "primary": "aeryszzl@163.com",
-    "university": "zhaolinzhang@sdau.edu.cn"
-  },
-  "projects": [
-    "近年来，主持或参与国家级项目、JKW 项目、省重大项目和省自然科学基金项目共 8 项。",
-    "Led or contributed to eight research projects in recent years, including national projects, JKW projects, major provincial projects and projects funded by provincial natural science foundations."
-  ],
-  "progress": {
-    "submitted": {
-      "IoT-J": 2,
-      "TAES": 2,
-      "COMPAG": 1
-    },
-    "writing": {
-      "COMPAG": 3,
-      "TAES": 3
-    }
-  },
-  "patents": [
-    {
-      "number": "CN112946599B",
-      "title": [
-        "一种基于稀布阵列的雷达空间谱估计方法",
-        "Radar spatial spectrum estimation using a sparse array"
-      ],
-      "type": [
-        "发明专利",
-        "Invention patent"
-      ]
-    },
-    {
-      "number": "CN208537169U",
-      "title": [
-        "一种滚动轴承远程监测与诊断装置",
-        "A device for remote monitoring and diagnosis of rolling bearings"
-      ],
-      "type": [
-        "实用新型",
-        "Utility model"
-      ]
-    },
-    {
-      "number": "CN206988083U",
-      "title": [
-        "一种高压隔膜泵单向阀远程监测与诊断系统",
-        "Remote monitoring and diagnosis of check valves in high-pressure diaphragm pumps"
-      ],
-      "type": [
-        "实用新型",
-        "Utility model"
-      ]
-    }
-  ],
-  "software": [
-    {
-      "number": "2017SR410961",
-      "title": [
-        "轴承振动信号远程监测系统",
-        "Remote monitoring system for bearing vibration signals"
-      ]
-    },
-    {
-      "number": "2017SR486131",
-      "title": [
-        "高压隔膜泵监测系统",
-        "High-pressure diaphragm pump monitoring system"
-      ]
-    },
-    {
-      "number": "2017SR404617",
-      "title": [
-        "电机振动信号远程监测系统",
-        "Remote monitoring system for motor vibration signals"
-      ]
-    }
-  ]
-};
+        "小样本 LFM 信号的匹配累积高精度时延估计",
+        "Accurate T
