@@ -1,7 +1,7 @@
 window.PROFILE = {
   "name": "Huaxia Zhang",
   "chineseName": "张华霞",
-  "orcid": "",
+  "orcid": "https://orcid.org/0000-0001-8928-1811",
   "department": "https://xinxi.sdau.edu.cn/_t4358/3401/list.psp",
   "faculty": "",
   "school": "https://xinxi.sdau.edu.cn/",
@@ -12,7 +12,7 @@ window.PROFILE = {
   },
   "email": {
     "primary": "skdzhx@163.com",
-    "university": ""
+    "university": "zhanghuaxia@sdau.edu.cn"
   },
   "education": [
     {
@@ -213,4 +213,378 @@ window.PROFILE = {
       "month": 0,
       "label": [
         "小样本 LFM 信号的匹配累积高精度时延估计",
-        "Accurate T
+        "Accurate TDOA estimation for small-sample LFM signals"
+      ],
+      "titleZh": "基于匹配累积估计器的小样本线性调频信号高精度时延估计",
+      "corresponding": []
+    },
+    {
+      "year": 2024,
+      "title": "Improved analytical solution with optimization constraints using TDOA and FDOA measurements for USV/AUV collaborative localization",
+      "authors": [
+        "Huaxia Zhang",
+        "Huigang Wang",
+        "J. Lei"
+      ],
+      "journal": "Signal Processing",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "",
+      "url": "",
+      "publisher": "Elsevier",
+      "month": 0,
+      "label": [
+        "基于 TDOA/FDOA 的 USV/AUV 协同定位改进解析解",
+        "Improved TDOA/FDOA analytical solution for USV/AUV localization"
+      ],
+      "titleZh": "面向 USV/AUV 协同定位的 TDOA/FDOA 约束优化改进解析解",
+      "corresponding": []
+    },
+    {
+      "year": 2023,
+      "title": "Three-Dimensional Parameter Estimation Algorithm for Uniformly Rectilinearly Moving Helicopter Using a Single Hydrophone",
+      "authors": [
+        "Huaxia Zhang",
+        "Huigang Wang",
+        "Weitao Sun",
+        "Qingyue Gu",
+        "Shaowei Rong"
+      ],
+      "journal": "Journal of Electronics & Information Technology",
+      "volume": "45",
+      "issue": "6",
+      "pages": "2180-2187",
+      "doi": "",
+      "url": "",
+      "publisher": "JEIT",
+      "month": 6,
+      "label": [
+        "单水听器匀速直线运动直升机三维参数估计",
+        "3D parameter estimation of a rectilinearly moving helicopter"
+      ],
+      "titleZh": "采用单水听器匀速直线运动直升机三维参数估计算法",
+      "corresponding": []
+    },
+    {
+      "year": 2022,
+      "title": "Three-Dimensional Parameter Estimation Algorithm for Uniformly Circularly Moving Helicopter Using a Single Hydrophone",
+      "authors": [
+        "Huaxia Zhang",
+        "Weitao Sun",
+        "Huigang Wang",
+        "Shaowei Rong"
+      ],
+      "journal": "Journal of Electronics & Information Technology",
+      "volume": "44",
+      "issue": "11",
+      "pages": "3910-3916",
+      "doi": "",
+      "url": "",
+      "publisher": "JEIT",
+      "month": 11,
+      "label": [
+        "单水听器匀速圆弧运动直升机三维参数估计",
+        "3D parameter estimation of a circularly moving helicopter"
+      ],
+      "titleZh": "采用单水听器的匀速圆弧运动直升机三维参数估计算法",
+      "corresponding": []
+    },
+    {
+      "year": 2022,
+      "title": "Analysis of Motion Effects of Mobile Platform in Underwater Near-field Positioning",
+      "authors": [
+        "Huaxia Zhang",
+        "Huigang Wang",
+        "Y. Xie"
+      ],
+      "journal": "OCEANS 2022, Hampton Roads",
+      "volume": "",
+      "issue": "",
+      "pages": "1-4",
+      "doi": "",
+      "url": "",
+      "publisher": "IEEE",
+      "month": 10,
+      "label": [
+        "水下近场定位中移动平台运动效应分析",
+        "Motion effects in underwater near-field positioning"
+      ],
+      "titleZh": "水下近场定位中移动平台运动效应分析",
+      "corresponding": []
+    },
+    {
+      "year": 2020,
+      "title": "Airborne Aircraft Target Classification Method Based on VFDT Features",
+      "authors": [
+        "Qiusheng Li",
+        "Huaxia Zhang"
+      ],
+      "journal": "Radar Science and Technology",
+      "volume": "18",
+      "issue": "4",
+      "pages": "438-442",
+      "doi": "",
+      "url": "",
+      "publisher": "CNKI",
+      "month": 8,
+      "label": [
+        "基于 VFDT 特征的空中飞机目标分类",
+        "Aircraft target classification based on VFDT features"
+      ],
+      "titleZh": "基于 VFDT 特征的空中飞机目标分类方法",
+      "corresponding": []
+    },
+    {
+      "year": 2020,
+      "title": "Multifractal Characteristics Analysis and Gesture Recognition of Surface Electromyography Signals",
+      "authors": [
+        "Huaxia Zhang",
+        "Qiusheng Li",
+        "Ju Xiao"
+      ],
+      "journal": "Journal of Gannan Normal University",
+      "volume": "41",
+      "issue": "3",
+      "pages": "36-40",
+      "doi": "10.13698/j.cnki.cn36-1346/c.2020.03.009",
+      "url": "",
+      "publisher": "CNKI",
+      "month": 0,
+      "label": [
+        "表面肌电信号的多重分形特性分析与手势识别",
+        "Multifractal analysis and gesture recognition of sEMG signals"
+      ],
+      "titleZh": "表面肌电信号的多重分形特性分析与手势识别",
+      "corresponding": []
+    },
+    {
+      "year": 2019,
+      "title": "Target classification with low-resolution radars based on multifractal correlation features in fractional Fourier domain",
+      "authors": [
+        "Huaxia Zhang",
+        "Qiusheng Li",
+        "C. C. Rong"
+      ],
+      "journal": "Progress In Electromagnetics Research M",
+      "volume": "94",
+      "issue": "",
+      "pages": "161-176",
+      "doi": "",
+      "url": "",
+      "publisher": "EMW Publishing",
+      "month": 0,
+      "label": [
+        "分数阶 Fourier 域多重分形关联特征雷达目标分类",
+        "Low-resolution radar target classification via multifractal correlation"
+      ],
+      "titleZh": "基于分数阶 Fourier 域多重分形关联特征的低分辨雷达目标分类",
+      "corresponding": []
+    },
+    {
+      "year": 2019,
+      "title": "Target classification with low-resolution radars based on multifractal features in fractional Fourier domain",
+      "authors": [
+        "Huaxia Zhang",
+        "Qiusheng Li",
+        "C. C. Rong",
+        "X. Yuan"
+      ],
+      "journal": "Progress In Electromagnetics Research M",
+      "volume": "79",
+      "issue": "",
+      "pages": "51-60",
+      "doi": "",
+      "url": "",
+      "publisher": "EMW Publishing",
+      "month": 0,
+      "label": [
+        "分数阶 Fourier 域多重分形特征雷达目标分类",
+        "Low-resolution radar target classification via multifractal features"
+      ],
+      "titleZh": "基于分数阶 Fourier 域多重分形特征的低分辨雷达目标分类",
+      "corresponding": []
+    },
+    {
+      "year": 2019,
+      "title": "Multifractal Features and Target Classification of Aircraft Echoes in FRFT Domain",
+      "authors": [
+        "Huaxia Zhang",
+        "Qiusheng Li"
+      ],
+      "journal": "Radar Science and Technology",
+      "volume": "17",
+      "issue": "6",
+      "pages": "647-654",
+      "doi": "",
+      "url": "",
+      "publisher": "CNKI",
+      "month": 12,
+      "label": [
+        "飞机回波 FRFT 域的多重分形特征与目标分类",
+        "Multifractal features of aircraft echoes in the FRFT domain"
+      ],
+      "titleZh": "飞机回波 FRFT 域的多重分形特征与目标分类",
+      "corresponding": []
+    },
+    {
+      "year": 2019,
+      "title": "Aircraft Target Classification Based on ARMA Harmonic Retrieval",
+      "authors": [
+        "Qiusheng Li",
+        "Huaxia Zhang",
+        "Yangchen Deng"
+      ],
+      "journal": "Journal of Gannan Normal University",
+      "volume": "40",
+      "issue": "3",
+      "pages": "51-56",
+      "doi": "10.13698/j.cnki.cn36-1346/c.2019.03.012",
+      "url": "",
+      "publisher": "CNKI",
+      "month": 0,
+      "label": [
+        "基于 ARMA 谐波恢复的飞机目标分类",
+        "Aircraft target classification based on ARMA harmonic retrieval"
+      ],
+      "titleZh": "基于 ARMA 谐波恢复的飞机目标分类",
+      "corresponding": []
+    },
+    {
+      "year": 2018,
+      "title": "Research on Analysis of High-Order Fractal Characteristics of Aircraft Echoes and Classification of Targets in Low-Resolution Radars",
+      "authors": [
+        "Qiusheng Li",
+        "Huaxia Zhang",
+        "H. L. Wei"
+      ],
+      "journal": "Progress In Electromagnetics Research M",
+      "volume": "75",
+      "issue": "",
+      "pages": "61-68",
+      "doi": "",
+      "url": "",
+      "publisher": "EMW Publishing",
+      "month": 0,
+      "label": [
+        "飞机回波高阶分形特征分析与低分辨雷达目标分类",
+        "High-order fractal characteristics of aircraft echoes"
+      ],
+      "titleZh": "低分辨雷达飞机回波高阶分形特征分析与目标分类研究",
+      "corresponding": []
+    },
+    {
+      "year": 2018,
+      "title": "Research on College Students' Behavior Analysis Based on Association Rules and Apriori Algorithm",
+      "authors": [
+        "Huaxia Zhang",
+        "Qiusheng Li",
+        "Pengbo Pu"
+      ],
+      "journal": "Journal of Gannan Normal University",
+      "volume": "39",
+      "issue": "3",
+      "pages": "133-136",
+      "doi": "10.13698/j.cnki.cn36-1346/c.2018.03.028",
+      "url": "",
+      "publisher": "CNKI",
+      "month": 0,
+      "label": [
+        "关联规则及 Apriori 算法的大学生行为分析研究",
+        "College student behavior analysis using Apriori algorithm"
+      ],
+      "titleZh": "关联规则及 Apriori 算法的大学生行为分析研究",
+      "corresponding": []
+    }
+  ],
+  "patents": [
+    {
+      "number": "CN202610313310.1",
+      "title": [
+        "一种采用自适应能量补偿进行约束耦合的跨域协同跟踪方法",
+        "Cross-domain collaborative tracking method using adaptive energy compensation with constraint coupling"
+      ],
+      "type": [
+        "发明专利",
+        "Invention patent"
+      ]
+    },
+    {
+      "number": "CN202511468333.1",
+      "title": [
+        "一种Chirp信号稳定的传输时间估计方法",
+        "A stable transmission time estimation method for Chirp signals"
+      ],
+      "type": [
+        "发明专利",
+        "Invention patent"
+      ]
+    },
+    {
+      "number": "CN202311638120.X",
+      "title": [
+        "线性调频信号使用匹配累积估计器进行无网格时延估计的设计方法",
+        "Gridless time-delay estimation for LFM signals using a matching cumulative estimator"
+      ],
+      "type": [
+        "发明专利",
+        "Invention patent"
+      ]
+    },
+    {
+      "number": "ZL201811205568.1",
+      "title": [
+        "基于主成分分析的多重分形特征飞机目标分类方法",
+        "Aircraft target classification method based on PCA and multifractal features"
+      ],
+      "type": [
+        "发明专利（已授权）",
+        "Invention patent (Granted)"
+      ]
+    }
+  ],
+  "software": [
+    {
+      "number": "2026SR0636330",
+      "title": [
+        "声学目标时延估计与定位分析系统",
+        "Acoustic target time-delay estimation and localization analysis system"
+      ]
+    },
+    {
+      "number": "2019SR0530918",
+      "title": [
+        "肌电信号预处理系统",
+        "Electromyography signal preprocessing system"
+      ]
+    },
+    {
+      "number": "2019SR0530316",
+      "title": [
+        "肌电信号分形分析系统",
+        "Electromyography signal fractal analysis system"
+      ]
+    },
+    {
+      "number": "2019SR065257",
+      "title": [
+        "分数域雷达回波分形分析系统",
+        "Fractional-domain radar echo fractal analysis system"
+      ]
+    },
+    {
+      "number": "2019SR0123057",
+      "title": [
+        "雷达回波分形分析系统",
+        "Radar echo fractal analysis system"
+      ]
+    },
+    {
+      "number": "2017SR709388",
+      "title": [
+        "大学生行为趋势分析系统",
+        "College student behavior trend analysis system"
+      ]
+    }
+  ]
+};
