@@ -1,7 +1,7 @@
 window.PROFILE = {
   "name": "Huaxia Zhang",
   "chineseName": "张华霞",
-  "orcid": "https://orcid.org/0000-0001-8928-1811",
+  "orcid": "",
   "department": "https://xinxi.sdau.edu.cn/_t4358/3401/list.psp",
   "faculty": "",
   "school": "https://xinxi.sdau.edu.cn/",
@@ -12,7 +12,7 @@ window.PROFILE = {
   },
   "email": {
     "primary": "skdzhx@163.com",
-    "university": "zhanghuaxia@sdau.edu.cn"
+    "university": ""
   },
   "education": [
     {
@@ -85,9 +85,7 @@ window.PROFILE = {
     "主持山东省自然科学基金青年项目（无人船/水下航行器跨域协同定位导航与跟踪控制，2025–2028），并作为子系统负责人或核心成员参与中船研究院所合作项目、水下低功耗声学通信定位一体机、多核 DSP 水声信号处理及超宽带稀疏阵方位估计等多项科研与工程项目。",
     "Principal Investigator of a Shandong Provincial Natural Science Foundation Youth Project (2025–2028) on USV/AUV cross-domain localization and tracking, and subsystem lead or key contributor to multiple marine acoustic signal processing, low-power underwater localization, and sparse array projects."
   ],
-  "featuredDois": [
-    "10.1109/JIOT.2026.3715797"
-  ],
+  "featuredDois": [],
   "progress": {
     "submitted": {},
     "writing": {}
@@ -116,35 +114,6 @@ window.PROFILE = {
         "Enhanced UKF for cross-domain USV/AUV tracking"
       ],
       "titleZh": "基于时变衰减因子增强无迹卡尔曼滤波的跨域 USV/AUV 协同跟踪方法",
-      "corresponding": []
-    },
-    {
-      "year": 2026,
-      "title": "Dual Similarity-Driven Federated Learning for Smart-Meter-Based Load Forecasting in IoT Power Systems",
-      "authors": [
-        "Hongyang Li",
-        "Zhijun Wang",
-        "Zhaolin Zhang",
-        "Huaxia Zhang",
-        "Chenglong Zhang",
-        "Yueyang Gong",
-        "Xue Zhang",
-        "Fenggang Sun",
-        "Peng Lan"
-      ],
-      "journal": "IEEE Internet of Things Journal",
-      "volume": "13",
-      "issue": "18",
-      "pages": "43195-43210",
-      "doi": "10.1109/JIOT.2026.3715797",
-      "url": "https://ieeexplore.ieee.org/document/11618428/",
-      "publisher": "IEEE Xplore",
-      "month": 9,
-      "label": [
-        "基于双重相似度的智能电表负荷预测",
-        "Smart-meter load forecasting with dual-similarity federated learning"
-      ],
-      "titleZh": "面向物联网电力系统智能电表负荷预测的双相似度驱动联邦学习",
       "corresponding": []
     },
     {
@@ -543,48 +512,5 @@ window.PROFILE = {
       ]
     }
   ],
-  "software": [
-    {
-      "number": "2026SR0636330",
-      "title": [
-        "声学目标时延估计与定位分析系统",
-        "Acoustic target time-delay estimation and localization analysis system"
-      ]
-    },
-    {
-      "number": "2019SR0530918",
-      "title": [
-        "肌电信号预处理系统",
-        "Electromyography signal preprocessing system"
-      ]
-    },
-    {
-      "number": "2019SR0530316",
-      "title": [
-        "肌电信号分形分析系统",
-        "Electromyography signal fractal analysis system"
-      ]
-    },
-    {
-      "number": "2019SR065257",
-      "title": [
-        "分数域雷达回波分形分析系统",
-        "Fractional-domain radar echo fractal analysis system"
-      ]
-    },
-    {
-      "number": "2019SR0123057",
-      "title": [
-        "雷达回波分形分析系统",
-        "Radar echo fractal analysis system"
-      ]
-    },
-    {
-      "number": "2017SR709388",
-      "title": [
-        "大学生行为趋势分析系统",
-        "College student behavior trend analysis system"
-      ]
-    }
-  ]
+  "software": []
 };
