@@ -1,39 +1,39 @@
 window.PROFILE = {
-  "name": "Zhaolin Zhang",
-  "orcid": "https://orcid.org/0000-0001-6150-5326",
+  "name": "Huaxia Zhang",
+  "orcid": "https://orcid.org/0000-0001-8928-1811",
   "education": [
     {
-      "from": "2019-09",
-      "to": "2025-03",
-      "zh": "哈尔滨工业大学",
-      "en": "Harbin Institute of Technology",
+      "from": "2020-09",
+      "to": "2024-12",
+      "zh": "西北工业大学",
+      "en": "Northwestern Polytechnical University",
       "degree": [
         "信息与通信工程博士",
         "Ph.D. in Information and Communication Engineering"
       ],
-      "url": "https://www.hit.edu.cn/"
+      "url": "https://www.nwpu.edu.cn/"
     },
     {
-      "from": "2016-09",
-      "to": "2019-07",
-      "zh": "昆明理工大学",
-      "en": "Kunming University of Science and Technology",
+      "from": "2017-09",
+      "to": "2020-07",
+      "zh": "赣南师范大学",
+      "en": "Gannan Normal University",
       "degree": [
-        "仪器仪表工程硕士",
-        "Master’s degree in Instrumentation Engineering"
+        "电子科学与技术硕士",
+        "Master’s degree in Electronic Science and Technology"
       ],
-      "url": "https://www.kmust.edu.cn/"
+      "url": "https://www.gnnu.edu.cn/"
     },
     {
-      "from": "2011-09",
-      "to": "2015-07",
-      "zh": "哈尔滨理工大学",
-      "en": "Harbin University of Science and Technology",
+      "from": "2013-09",
+      "to": "2017-07",
+      "zh": "山东科技大学",
+      "en": "Shandong University of Science and Technology",
       "degree": [
-        "自动化本科",
-        "Bachelor’s degree in Automation"
+        "电子信息科学与技术本科",
+        "Bachelor’s degree in Electronic Information Science and Technology"
       ],
-      "url": "https://www.hrbust.edu.cn/"
+      "url": "https://www.sdust.edu.cn/"
     }
   ],
   "papers": [
